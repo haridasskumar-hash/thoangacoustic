@@ -446,7 +446,7 @@ window.THOANG_EVENTS = [
     "id": "event-1796569822183",
     "titleVi": "🎷 GOLDEN HOUR | Saxophone Night",
     "titleEn": "🎷 GOLDEN HOUR | Saxophone Night",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "time": "20:30",
     "endTime": "22:30",
     "artists": "",
